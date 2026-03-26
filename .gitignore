@@ -1,0 +1,67 @@
+# Environment
+.env
+.env.local
+.env.*.local
+venv/
+.venv/
+env/
+env*/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+data/*.csv
+data/*.xlsx
+logs/
+output/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Round metadata
+score.json
+progress.txt
+task.json
+ideas.md
+research.md
+discoveries.md
+CLAUDE.md
+CLAUDE_AUTO.md
+memory/
+skills/
